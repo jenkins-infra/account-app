@@ -57,7 +57,7 @@ testing {
 
                 implementation("com.unboundid:unboundid-ldapsdk:7.0.6")
 
-                implementation("com.icegreen:greenmail-junit5:2.1.15")
+                implementation("com.icegreen:greenmail-junit5:2.1.16")
             }
 
             targets {
