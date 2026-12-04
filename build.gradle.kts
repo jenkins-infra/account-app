@@ -55,7 +55,7 @@ testing {
                 implementation("org.seleniumhq.selenium:selenium-chrome-driver:4.54.0")
                 implementation("org.assertj:assertj-core:3.27.7")
 
-                implementation("com.unboundid:unboundid-ldapsdk:7.0.6")
+                implementation("com.unboundid:unboundid-ldapsdk:7.0.7")
 
                 implementation("com.icegreen:greenmail-junit5:2.1.16")
             }
