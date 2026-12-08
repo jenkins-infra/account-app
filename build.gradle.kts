@@ -81,7 +81,7 @@ dependencies {
     implementation("commons-codec:commons-codec:1.23.0")
     implementation("org.apache.commons:commons-lang3:3.22.0")
 
-    implementation("org.kohsuke.stapler:stapler-jelly:2129.v1f9fb_81d8832")
+    implementation("org.kohsuke.stapler:stapler-jelly:2133.vd6511db_61f26")
 
     implementation("commons-jelly:commons-jelly-tags-define:1.0")
 
