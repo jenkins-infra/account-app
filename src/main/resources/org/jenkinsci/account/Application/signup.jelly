@@ -10,7 +10,7 @@
       <div class="ac-form-group">
         <label for="userid">Username</label>
         <div class="ac-description">
-          Only letters, numbers, and '_' is allowed.
+          Only letters, numbers, and '_' is allowed. Letters will be changed to lowercase.
         </div>
         <input autofocus="autofocus" autocomplete="username" type="text" name="userid" id="userid" class="form-control text"/>
       </div>
