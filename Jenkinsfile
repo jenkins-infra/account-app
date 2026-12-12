@@ -1,5 +1,5 @@
 // Integration tests requires an x86_64 CPU for Selenium. A VM is required at least in infra.ci (AKS does not fare well with chromium (sandbox?) compared to EKS).
-final String agentLabel = infra.isInfra() ? 'linux-amd64-docker' : 'linux-amd64'
+final String agentLabel = infra.isInfraCiController() ? 'linux-amd64-docker' : 'linux-amd64'
 
 pipeline {
     environment {
@@ -41,7 +41,7 @@ pipeline {
                     rebuildImageOnPeriodicJob: false,
                     publishToPrivateAzureRegistry: true,
                     targetplatforms: 'linux/arm64',
-                    disablePublication: !infra.isInfra()
+                    disablePublication: !infra.isInfraCiController()
                 ])
             }
         }
