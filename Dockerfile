@@ -5,7 +5,7 @@ WORKDIR /app
 COPY --exclude=entrypoint.sh . .
 RUN ./gradlew --no-daemon --info war -x test -x integrationTest
 
-FROM jetty:11.0.26-jre21 AS production
+FROM jetty:12.0.42-jre21 AS production
 
 LABEL \
   description="Deploy Jenkins infra account app" \
@@ -38,7 +38,8 @@ COPY entrypoint.sh /entrypoint.sh
 RUN chmod 0755 /entrypoint.sh &&\
   chown -R jetty:root /etc/accountapp &&\
   chown -R jetty:root /var/lib/jetty &&\
-  chown -R jetty:root /home/jetty/dd-java-agent.jar
+  chown -R jetty:root /home/jetty/dd-java-agent.jar &&\
+  java -jar "${JETTY_HOME}/start.jar" --add-modules=ee10-deploy
 
 COPY circuitBreaker.txt /etc/accountapp/circuitBreaker.txt
 
