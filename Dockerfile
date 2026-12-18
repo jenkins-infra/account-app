@@ -5,7 +5,7 @@ WORKDIR /app
 COPY --exclude=entrypoint.sh . .
 RUN ./gradlew --no-daemon --info war -x test -x integrationTest
 
-FROM jetty:12.0.42-jre21 AS production
+FROM jetty:11.0.26-jre21 AS production
 
 LABEL \
   description="Deploy Jenkins infra account app" \
