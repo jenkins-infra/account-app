@@ -16,11 +16,6 @@ main_command=("java"
     "-Dcom.sun.jndi.ldap.connect.timeout=1000"
 )
 
-if [ -n "${DD_AGENT_SERVICE_HOST}" ] && [ -n "${DD_AGENT_SERVICE_PORT}" ]
-then
-    main_command+=("-Ddd.agent.host=${DD_AGENT_SERVICE_HOST}" "-Ddd.agent.port=${DD_AGENT_SERVICE_PORT}" "-javaagent:/home/jetty/dd-java-agent.jar")
-fi
-
 if [ -f "${CUSTOM_CERT_FILE}" ]
 then
     if [ ! -f ${CUSTOM_CACERT_FILE} ]
